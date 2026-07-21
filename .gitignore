@@ -1,0 +1,43 @@
+# Ignore build outputs
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+
+# Rider files
+.idea/
+*.iml
+
+# VS Code files
+.vscode/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# OneDrive sync artifacts
+~$*
+
+# NuGet
+*.nupkg
+packages/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Database files
+*.mdf
+*.ldf
+*.sqlite
+*.env
+*node_modules
